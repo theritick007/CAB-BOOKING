@@ -31,5 +31,4 @@ Cab_Booking
 
 ## Author
 
-Amarjeet Kumar
-Priyanshu 
+Ritick Aryan
